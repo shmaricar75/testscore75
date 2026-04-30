@@ -1,0 +1,16 @@
+{
+  "name": "diet-test-scores",
+  "version": "1.0.0",
+  "description": "A frontend HTML page for diet test scores with Vercel serverless backend.",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.1.0",
+    "@vercel/postgres": "^0.10.0"
+  }
+}
